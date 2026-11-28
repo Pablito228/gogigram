@@ -1,0 +1,12 @@
+.env
+.venv/
+data/
+__pycache__/
+*.py[co]
+*.session
+*.session-*
+chatgpt-session.json
+chatgpt-host.json
+.chatgpt.lock
+gogi-source.zip
+gogigram-source.zip
