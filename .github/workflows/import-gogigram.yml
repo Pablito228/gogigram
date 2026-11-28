@@ -1,4 +1,4 @@
-name: Import gogigram
+name: Publish gogigram
 'on':
   push:
     branches: [import-gogigram]
